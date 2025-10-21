@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimal green cricket bat icon - transparent background -->
+  <!-- Bat blade -->
+  <path d="M11 4 L20 4 C21.1 4 22 4.9 22 6 L22 24 C22 25.1 21.1 26 20 26 L11 26 C9.9 26 9 25.1 9 24 L9 6 C9 4.9 9.9 4 11 4 Z" fill="#059669"/>
+  <!-- Handle -->
+  <rect x="14" y="1.5" width="2" height="6" rx="1" fill="#059669"/>
+  <!-- Grip lines -->
+  <line x1="14.4" y1="2" x2="14.4" y2="6" stroke="#047857" stroke-width="0.35"/>
+  <line x1="15.6" y1="2" x2="15.6" y2="6" stroke="#047857" stroke-width="0.35"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg width="16" height="16" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cricket bat -->
+  <path d="M8 10L10.5 10C11.3 10 12 10.7 12 11.5L12 26C12 26.8 11.3 27.5 10.5 27.5L8 27.5C7.2 27.5 6.5 26.8 6.5 26L6.5 11.5C6.5 10.7 7.2 10 8 10Z" fill="#059669"/>
+  <rect x="6" y="6" width="6.5" height="4" rx="2" fill="#059669"/>
+  
+  <!-- Cricket ball -->
+  <circle cx="22" cy="14" r="4" fill="#dc2626"/>
+  <path d="M19 12.5C19 12.5 22.5 12.5 25 13.5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M19 15.5C19 15.5 22.5 15.5 25 14.5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  
+  <!-- Analysis/Motion arc -->
+  <path d="M16 14C16 14 18 10 22 8" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-dasharray="2,2"/>
+  
+  <!-- Target/Analysis point -->
+  <circle cx="22" cy="8" r="1.5" fill="#059669"/>
+  <circle cx="22" cy="8" r="2.5" stroke="#059669" stroke-width="1" fill="none"/>
+</svg>
